@@ -1,0 +1,20 @@
+{
+    "projectName": "ProCalc",
+    "packageName": "com.procalc.app",
+    "sdk": {
+        "min": 24,
+        "target": 34,
+        "compile": 34
+    },
+    "features": [
+        "Jetpack Compose",
+        "Material3",
+        "ViewModel",
+        "Math Evaluator",
+        "History",
+        "Dark Mode",
+        "Arabic Support"
+    ],
+    "buildSystem": "Gradle Kotlin DSL",
+    "compatibility": "Anti-Break Standards"
+}
